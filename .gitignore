@@ -1,0 +1,30 @@
+# Dataset & large archives (do not push to GitHub)
+data/
+standardized_256/
+*.zip
+*.tar.gz
+
+# Training outputs, checkpoints, and saved weights
+outputs/
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
